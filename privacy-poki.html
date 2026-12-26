@@ -3,7 +3,7 @@
   Hosted Privacy Policy for the Poki build: the URL for Poki's Settings > General (hosted page, no Google Doc).
   build.js copies it into dist/ on the web build only, so `npm run deploy` publishes it at
   https://valeriitsarov.github.io/snug-nest-3D/privacy-poki.html (that public repo holds only this page for now).
-  The in-game text is src/legal.ts (LEGAL_LINES): edit both together. When ads are added, change section 1
+  The in-game text is src/legal.ts (LEGAL_LINES): edit both together. Ads since 0.1.85 (docs/spec.md section 8)
 -->
 <html lang="en">
 <head>
@@ -33,7 +33,7 @@
 <p class="meta">
   Snug Nest: Bird Puzzle, Poki edition<br>
   Developer: Aiwa Int · Contact: <a href="mailto:aiwainit2023@gmail.com">aiwainit2023@gmail.com</a><br>
-  Last updated: 22 December 2026
+  Last updated: 26 December 2026
 </p>
 
 <p>This game is distributed on the Poki platform. By playing it you agree to the points below.</p>
@@ -42,16 +42,21 @@
 <ul>
   <li><strong>Saved progress.</strong> Your progress and settings are stored locally in your browser, so you
     can pick up where you left off. They are not sent anywhere.</li>
-  <li><strong>The Poki platform.</strong> The game itself currently shows no ads. It runs on Poki and uses the Poki
-    SDK. Poki and its partners may process technical data such as your device type, browser and IP address (for
-    approximate location), may show ads around the game, and may ask selected players for their consent to record a
-    playtest, all under Poki's own <a href="https://poki.com/en/c/privacy-statement">Privacy Statement</a>.</li>
+  <li><strong>Ads.</strong> The game shows ads through the Poki SDK: a short break before the next level and, only if
+    you press its button, a video for one extra letter. Poki and its partners choose and serve these ads. The game
+    itself gives them no data about you.</li>
+  <li><strong>The Poki platform.</strong> The game runs on Poki and uses the Poki SDK. Poki and its partners may
+    process technical data such as your device type, browser and IP address (for approximate location), may show ads in
+    and around the game, may count events in the game such as a level started or finished, and may ask selected players
+    for their consent to record a playtest, all under Poki's own
+    <a href="https://poki.com/en/c/privacy-statement">Privacy Statement</a>.</li>
 </ul>
 
 <h2>2. What we do not do</h2>
 <ul>
-  <li>This version contains no analytics of any kind and no in-house tracking.</li>
-  <li>The game makes no network connections of its own, apart from loading its own files and the Poki SDK.</li>
+  <li>We run no analytics service of our own and no in-house tracking.</li>
+  <li>The game makes no network connections of its own, apart from loading its own files and the Poki SDK (which loads
+    the ads).</li>
   <li>We never ask for your name or email, or ask you to create an account.</li>
   <li>We do not sell your personal data.</li>
 </ul>
